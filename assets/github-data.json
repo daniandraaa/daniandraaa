@@ -1,25 +1,13 @@
 {
   "username": "daniandraaa",
-  "generated_at": "2026-11-30T19:26:45+00:00",
-  "from": "2025-12-01",
-  "to": "2026-11-30",
+  "generated_at": "2026-12-02T02:55:39+00:00",
+  "from": "2025-12-03",
+  "to": "2026-12-02",
   "calendar": {
     "totalContributions": 137,
     "weeks": [
       {
         "contributionDays": [
-          {
-            "date": "2025-12-01",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "weekday": 1
-          },
-          {
-            "date": "2025-12-02",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "weekday": 2
-          },
           {
             "date": "2025-12-03",
             "contributionCount": 0,
@@ -2405,6 +2393,18 @@
             "contributionCount": 0,
             "contributionLevel": "NONE",
             "weekday": 1
+          },
+          {
+            "date": "2026-12-01",
+            "contributionCount": 0,
+            "contributionLevel": "NONE",
+            "weekday": 2
+          },
+          {
+            "date": "2026-12-02",
+            "contributionCount": 0,
+            "contributionLevel": "NONE",
+            "weekday": 3
           }
         ]
       }
