@@ -1,19 +1,13 @@
 {
   "username": "daniandraaa",
-  "generated_at": "2026-12-10T23:00:07+00:00",
-  "from": "2025-12-11",
-  "to": "2026-12-10",
+  "generated_at": "2026-12-11T23:42:24+00:00",
+  "from": "2025-12-12",
+  "to": "2026-12-11",
   "calendar": {
-    "totalContributions": 139,
+    "totalContributions": 136,
     "weeks": [
       {
         "contributionDays": [
-          {
-            "date": "2025-12-11",
-            "contributionCount": 3,
-            "contributionLevel": "FIRST_QUARTILE",
-            "weekday": 4
-          },
           {
             "date": "2025-12-12",
             "contributionCount": 0,
@@ -2405,6 +2399,12 @@
             "contributionCount": 0,
             "contributionLevel": "NONE",
             "weekday": 4
+          },
+          {
+            "date": "2026-12-11",
+            "contributionCount": 0,
+            "contributionLevel": "NONE",
+            "weekday": 5
           }
         ]
       }
